@@ -1,2 +1,14 @@
-00000000: 5468 6973 2069 7320 6120 6d65 7373 6167  This is a messag
-00000010: 650a                                     e.
+#!/bin/bash
+
+echo 'Hello World!'
+
+echo 'current data'
+date
+
+echo 'current directory'
+pwd
+
+echo 'current directory contents'
+ls -la
+
+
