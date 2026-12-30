@@ -4,15 +4,16 @@ command=/sbin/ping
 
 if [ -f "$command" ]
 then
-	echo "File was found, now executing the command"
+
+	echo "File was found, now execute the command"
 
 	if "$command" -c 3 127.0.0.1
 then
-	echo "Ping succesful!"
+	echo "Ping successful"
 else
-	echo "Ping failed!"
+	echo "Ping Failed"
 fi
 
 else
-	echo "Command not found and must be installed!"
+	echo "Command not found and need to be installed"
 fi
