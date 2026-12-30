@@ -1,14 +1,15 @@
 #!/bin/bash
 
-number=5 
+score=75
 
-if [ $number -eq 5 ]
+if [ $score -gt 90 ]
 then
 
-	echo "Number is equal to 5"
+	echo "Excellent"
+elif [ $score -gt 70 ]
+then
+	echo "Good job!"
 else
-	echo "Number is not equal to 5"
-
+	echo "Better luck next time!"
 fi
-
 
