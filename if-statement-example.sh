@@ -1,15 +1,18 @@
 #!/bin/bash
 
-score=75
+command=/sbin/ping
 
-if [ $score -gt 90 ]
+if [ -f "$command" ]
 then
+	echo "File was found, now executing the command"
 
-	echo "Excellent"
-elif [ $score -gt 70 ]
+	if "$command" -c 3 127.0.0.1
 then
-	echo "Good job!"
+	echo "Ping succesful!"
 else
-	echo "Better luck next time!"
+	echo "Ping failed!"
 fi
 
+else
+	echo "Command not found and must be installed!"
+fi
