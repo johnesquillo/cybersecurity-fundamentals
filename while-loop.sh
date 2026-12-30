@@ -1,9 +1,8 @@
 #!/bin/bash
 
-counter=1
+input_file="hex_message.txt"
 
-while [ $counter -le 5 ]
+while IFS= read -r host
 do
-	echo "counter: $counter"
-	counter=$((counter+1))
-done
+	echo "Hostname: $host"
+done < "$input_file"
