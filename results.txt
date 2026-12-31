@@ -1,0 +1,23 @@
+Hostname: scanme.nmap.org
+scanme.nmap.org.	101	IN	A	45.33.32.156
+Hostname: debian.org
+debian.org.		1	IN	A	151.101.194.132
+debian.org.		1	IN	A	151.101.2.132
+debian.org.		1	IN	A	151.101.66.132
+debian.org.		1	IN	A	151.101.130.132
+Hostname: stackexhange.com
+stackexhange.com.	3600	IN	A	103.224.182.245
+Hostname: 
+.			61568	IN	NS	f.root-servers.net.
+.			61568	IN	NS	g.root-servers.net.
+.			61568	IN	NS	h.root-servers.net.
+.			61568	IN	NS	i.root-servers.net.
+.			61568	IN	NS	j.root-servers.net.
+.			61568	IN	NS	k.root-servers.net.
+.			61568	IN	NS	l.root-servers.net.
+.			61568	IN	NS	m.root-servers.net.
+.			61568	IN	NS	a.root-servers.net.
+.			61568	IN	NS	b.root-servers.net.
+.			61568	IN	NS	c.root-servers.net.
+.			61568	IN	NS	d.root-servers.net.
+.			61568	IN	NS	e.root-servers.net.

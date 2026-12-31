@@ -1,0 +1,4 @@
+scanme.nmap.org
+debian.org
+stackexhange.com
+
